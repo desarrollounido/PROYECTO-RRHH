@@ -17,6 +17,10 @@ use App\Repositories\Interfaces\PensionInterface;
 use App\Repositories\Eloquent\PensionRepository;
 use App\Repositories\Interfaces\CesantiaInterface;
 use App\Repositories\Eloquent\CesantiaRepository;
+use App\Repositories\Interfaces\CompensacionInterface;
+use App\Repositories\Eloquent\CompensacionRepository;
+use App\Repositories\Interfaces\AfiliacionInterface;
+use App\Repositories\Eloquent\AfiliacionRepository;
 
 
 
@@ -36,7 +40,9 @@ class ServiceRepositoryProvider extends ServiceProvider
         $this->app->bind(ArlInterface::class, ArlRepository::class);
         $this->app->bind(PensionInterface::class, PensionRepository::class);
         $this->app->bind(CesantiaInterface::class, CesantiaRepository::class);
-     
+        $this->app->bind(CompensacionInterface::class, CompensacionRepository::class);
+        $this->app->bind(AfiliacionInterface::class, AfiliacionRepository::class);
+
     }
 
     /**

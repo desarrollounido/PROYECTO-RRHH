@@ -9,17 +9,20 @@ class ArlRepository implements ArlInterface
 {
     public function getAllArls()
     {
-        return Arl::all();
+        $arls = Arl::all();
+        return $arls;
     }
 
     public function getArlById($id)
     {
-        return Arl::find($id);
+        $arl = Arl::find($id);
+        return $arl;
     }
 
     public function createArl(array $data)
     {
-        return Arl::create($data);
+        $arl = Arl::create($data);
+        return $arl;
     }
 
     public function updateArl($id, array $data)
